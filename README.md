@@ -97,3 +97,7 @@ Hepsinde ENTER ile atık işleniyor, `q` ile çıkılıyor.
 - Kendi verimizle YOLO modeli henüz eğitilmedi; bunun için kutunun kamerasından 5 sınıflı bir atık veri seti toplanıp etiketlenecek.
 - Atık şu an ENTER'a basınca işleniyor. Kutuya atık konduğunu algılayan bir sensör (ör. kızılötesi) eklenince sistem tamamen otomatik olacak.
 - Kutuların doluluk durumu takip edilmiyor.
+
+## Lisans
+
+AGPL-3.0 (yerel model sürümleri Ultralytics YOLO kullandığı için). `siniflandirici_ile.py`'nin kullandığı model TrashNet (MIT) ile eğitildi.
